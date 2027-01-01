@@ -1,0 +1,1 @@
+name,formula,n_atoms,n_heavy,charge,mult,reference,E_ccsd(t),E_ccsdt,dT_Eh,dT_kcal,dT_over_(T),wall_ccsdt_s,diag_max_abs_t3,diag_cc_conv_ccsdt,diag_point_group,E_scf,S2,E_corr_mp2,E_corr_ccsd,dE_[T],dE_(T),E5_ST,max_abs_t1,max_abs_t2,homo_alpha,lumo_alpha,homo_beta,lumo_beta,n_basis,n_frozen_core,n_occ_alpha,n_occ_beta,n_ccsd_iter

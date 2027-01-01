@@ -1,0 +1,10 @@
+Networks from final5_trained.tgz, put in on 27 Dec 2026 01:11
+mean / largest error, kcal/mol (number of molecules)
+network with CCSDT/cc-pVDZ, trained on 6261 molecules
+   training molecules, without the diatomic scans     0.004 / 0.04 (5359)
+   left out of training (cross-validation)            0.008 / 0.32 (5359)
+network without CCSDT, trained on 6304 molecules
+   training molecules, without the diatomic scans     0.014 / 0.13 (5402)
+   left out of training (cross-validation)            0.028 / 2.17 (5402)
+      where CCSDT/cc-pVDZ is not needed               0.019 / 0.44 (3955)
+      where it is needed (ratio > 0.05 or T2 > 0.12)  0.054 / 2.17 (1447)

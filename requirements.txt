@@ -1,0 +1,9 @@
+# tested with Python 3.13 and these versions
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+scikit-learn==1.10.0
+threadpoolctl==3.8.0
+torch==2.16.0
+pyscf==2.15.1
+pytblis

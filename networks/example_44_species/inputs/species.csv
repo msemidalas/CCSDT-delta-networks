@@ -1,0 +1,45 @@
+name,correlated_electrons,cc-pVDZ from,dT_TZ_CCSDT,note
+GMTKN55_ALK8_LI+,0,"CFOUR, 28 December",0.0,
+GMTKN55_ALK8_LI2,2,"CFOUR, 28 December",7.36135164611085e-08,
+GMTKN55_ALK8_LI_H,2,"CFOUR, 28 December",3.642219337320896e-08,
+GMTKN55_ALK8_NA+,0,"CFOUR, 28 December",-1.7834891934853657e-11,
+GMTKN55_ALK8_NA2,2,"CFOUR, 28 December",1.5766044470410634e-08,
+GMTKN55_ALKBDE10_BE,2,"CFOUR, 28 December",-1.2701653338164077e-06,
+GMTKN55_ALKBDE10_CA,2,"CFOUR, 28 December",1.419657398014351e-08,
+GMTKN55_ALKBDE10_CAO,8,CFOUR,0.4845632449482049,"cc-pVDZ values in doubt when the networks were trained, therefore left out of the training"
+GMTKN55_ALKBDE10_H,2,"CFOUR, 28 December",-1.393350932410442e-13,
+GMTKN55_ALKBDE10_K,1,PySCF,-7.133956773941463e-11,
+GMTKN55_ALKBDE10_LI,1,"CFOUR, 28 December",-1.6720211188925305e-12,
+GMTKN55_ALKBDE10_MG,2,"CFOUR, 28 December",-1.8963840594329894e-07,
+GMTKN55_ALKBDE10_NA,1,"CFOUR, 28 December",3.5669783869707314e-11,
+GMTKN55_BH76_H,2,"CFOUR, 28 December",-1.393350932410442e-13,
+GMTKN55_BH76_H2,2,"CFOUR, 28 December",9.635857708177652e-07,
+GMTKN55_G21EA_EA_23N,11,PySCF,-0.3183756501981913,<S2> is 0.902 in cc-pVDZ and 0.772 in cc-pVTZ: dT(DZ) and dT(TZ) are not directly comparable; models that use cc-pVDZ are uncertain
+GMTKN55_G21IP_AL+,2,"CFOUR, 28 December",-6.152502670766466e-07,
+GMTKN55_G21IP_B+,2,"CFOUR, 28 December",1.699362008228661e-06,
+GMTKN55_G21IP_BE+,1,"CFOUR, 28 December",0.0,
+GMTKN55_G21IP_BE,2,"CFOUR, 28 December",2.226264908744518e-06,
+GMTKN55_G21IP_H,2,"CFOUR, 28 December",-1.393350932410442e-13,
+GMTKN55_G21IP_IP_75,11,CFOUR,0.2358938352208469,"cc-pVDZ SCF state in doubt when the networks were trained, therefore left out of the training"
+GMTKN55_G21IP_IP_76,9,CFOUR,-0.5535642235402949,cc-pVDZ is another SCF state than cc-pVTZ (2Sigma_g+): disregard the models that use cc-pVDZ
+GMTKN55_G21IP_LI+,0,"CFOUR, 28 December",0.0,
+GMTKN55_G21IP_LI,1,"CFOUR, 28 December",0.0,
+GMTKN55_G21IP_MG+,1,"CFOUR, 28 December",5.3504675804560965e-11,
+GMTKN55_G21IP_MG,2,"CFOUR, 28 December",-1.2994502263734376e-07,
+GMTKN55_G21IP_NA+,0,"CFOUR, 28 December",5.3504675804560965e-11,
+GMTKN55_G21IP_NA,1,"CFOUR, 28 December",0.0,
+HET_407_C3H6F2,32,"CFOUR, 26 December",-0.3603962753259223,
+HET_483_C3H5N3,32,"CFOUR, 26 December",0.3313413962312354,
+GMTKN55_INV24_NCL3_TS,26,"CFOUR, 26 December",-0.546668564036623,
+GMTKN55_RC21_10E,29,"CFOUR, 26 December",-1.209941852917084,
+GMTKN55_RC21_2.2,19,"CFOUR, 26 December",-0.5499634669024233,
+GMTKN55_RC21_3P2,2,"CFOUR, 28 December",-1.393350932410442e-13,
+GMTKN55_RG18_C2H6AR,22,"CFOUR, 26 December",-0.5747578380405225,
+GMTKN55_SIE4X4_H2O2+_1.25,15,CFOUR,-1.1366891633931837,"cc-pVDZ SCF state in doubt when the networks were trained, therefore left out of the training"
+W4-17_be,2,"CFOUR, 28 December",2.970847124048248e-08,
+W4-17_h2,2,"CFOUR, 28 December",-5.204149709017278e-06,
+MET_0150_KO2,13,PySCF,0.0636317680383412,"the frozen orbitals are those of cc-pVTZ, but in cc-pVDZ K 3p mixes with the valence s orbitals of O or N, so dT(DZ) depends on this choice"
+MET_0166_H2KNO,14,"CFOUR, 28 December",0.0323053873831526,"the frozen orbitals are those of cc-pVTZ, but in cc-pVDZ K 3p mixes with the valence s orbitals of O or N, so dT(DZ) depends on this choice"
+MET_0662_H2HeN,9,CFOUR,-0.2439243346812972,split of (T) from a slightly different solution (1E-5 hartree); LIN/DZ and notSC-NN/DZ from cross-validation
+MET_0715_Cl2K2,16,"CFOUR, 28 December",-0.4146330089891096,"the frozen orbitals are those of cc-pVTZ, but in cc-pVDZ K 3p mixes with the valence s orbitals of Cl, so dT(DZ) depends on this choice"
+MET_1179_CCaFNO,24,"CFOUR, 28 December",0.1830861999448941,

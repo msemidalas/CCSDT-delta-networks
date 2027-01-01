@@ -1,0 +1,8 @@
+numpy
+scipy
+pandas
+scikit-learn
+threadpoolctl
+torch
+pyscf>=2.15
+pytblis
