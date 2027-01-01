@@ -4,13 +4,16 @@ This repository provides neural networks that predict the difference between CCS
 from smaller calculations. It also contains the geometries, total energies, training data and programs of the paper "How Much of CCSDT − CCSD(T) Must One
 Calculate? Δ-Scaling with Neural Networks".
 
+## Manual
+**The program has a complete manual: [manual.pdf](manual.pdf).** It explains the installation, how to run a molecule with PySCF or with CFOUR, all keywords,
+the warnings and error messages, the accuracy and limits, and the time and memory needed.
+
+## Models
 Three models can be used for a new molecule:
 
 - **NN/DZ** (default, most accurate): needs CCSD(T) with cc-pVTZ, and CCSD(T) and CCSDT with cc-pVDZ.
 - **NN/0**: needs no CCSDT calculation.
 - **LIN/DZ**: a linear expression with seven coefficients, without a neural network. It needs the same calculations as NN/DZ.
-
-The manual is [`networks/dT_network/manual.pdf`](networks/dT_network/manual.pdf). It explains the installation, all options, the checks and the limits.
 
 ## How to use the program
 To predict ΔE_CCSDT for a molecule, follow these steps:
@@ -66,6 +69,7 @@ wall times in seconds.
 | File | Content |
 |---|---|
 | `ESI_total_energies_and_dT.xlsx` | workbook of the Supporting Information: energies, ΔE_CCSDT, predictions, reactions, mean errors as formulas |
+| `manual.pdf` | manual of the program; the same file is in `networks/dT_network/` |
 | `geometries/training_6304_species.xyz` | geometries of the training set |
 | `geometries/new_molecules_96.xyz` | geometries of the molecules calculated after the training |
 | `energies/total_energies.csv` | total energies of all 6,400 species |
