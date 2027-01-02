@@ -4,6 +4,8 @@ This repository provides neural networks that predict the difference between CCS
 from smaller calculations. It also contains the geometries, total energies, training data and programs of the paper "How Much of CCSDT − CCSD(T) Must One
 Calculate? Δ-Scaling with Neural Networks".
 
+DOI of the data set: https://doi.org/10.5281/zenodo.25881288
+
 ## Manual
 **The program has a complete manual: [manual.pdf](manual.pdf).** It explains the installation, how to run a molecule with PySCF or with CFOUR, all keywords,
 the warnings and error messages, the accuracy and limits, and the time and memory needed.
@@ -81,6 +83,7 @@ wall times in seconds.
 | `networks/notSC_and_LIN/` | LIN/DZ and the networks that are not size-consistent, notSC-NN/DZ and notSC-NN/0 |
 | `networks/example_44_species/` | inputs and script that reproduce the predictions of 44 species |
 | `training/` | data and programs to train NN/DZ and NN/0 as in the paper, or with more molecules; see `README.md` there |
+| `networks/dT_network.tgz` | the same program as `networks/dT_network/`, as one package (the file named in the Supporting Information) |
 | `requirements.txt` | Python packages and the versions used for the tests |
 
 ## Geometries
@@ -129,7 +132,7 @@ frozen although they lie above O 2s and the lowest C 2s.
 cluster. `E_hartree` is the energy in the listed file. It agrees with `total_energies.csv`, which has the energies used in the paper, within 1 microhartree.
 
 ## CFOUR outputs (on Zenodo)
-The complete CFOUR outputs are too large for GitHub and are only in the Zenodo archive of the paper (DOI to follow):
+The complete CFOUR outputs are too large for GitHub and are only in the Zenodo archive of the paper, https://doi.org/10.5281/zenodo.25881288:
 
 | Folder on Zenodo | Content |
 |---|---|
@@ -164,4 +167,4 @@ National and Kapodistrian University of Athens
 
 **References**
 
-If you use this material, please cite: Semidalas E. How Much of CCSDT − CCSD(T) Must One Calculate? Δ-Scaling with Neural Networks. To be published.
+If you use this material, please cite: Semidalas E. How Much of CCSDT − CCSD(T) Must One Calculate? Δ-Scaling with Neural Networks. To be published. Data: https://doi.org/10.5281/zenodo.25881288
